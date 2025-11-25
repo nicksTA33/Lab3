@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "Lab3.BankAccountController",
+    "Method": "InterestAccrual",
+    "RelativePath": "api/BankAccount/accrual",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "interestRate",
+        "Type": "System.Decimal",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Lab3.BankAccountController",
+    "Method": "GetBalance",
+    "RelativePath": "api/BankAccount/balance",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Lab3.BankAccountController",
+    "Method": "Replenish",
+    "RelativePath": "api/BankAccount/replenish",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "amount",
+        "Type": "System.Decimal",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Lab3.BankAccountController",
+    "Method": "Withdraw",
+    "RelativePath": "api/BankAccount/withdraw",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "amount",
+        "Type": "System.Decimal",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
